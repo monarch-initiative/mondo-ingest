@@ -1,8 +1,9 @@
 subject_id	predicate_id	object_id	subject_label	object_label	mapping_justification	mapping_tool	confidence	subject_match_field	object_match_field	match_string
 ID	>A oboInOwl:source	A oboInOwl:hasDbXref								
 MONDO:0008715	MONDO:equivalentTo	OMIMPS:201180	acrofrontofacionasal dysostosis	Acrofrontofacionasal dysostosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	acrofrontofacionasal dysostosis
-MONDO:0017979	MONDO:equivalentTo	OMIMPS:601859	autoimmune lymphoproliferative syndrome	Autoimmune lymphoproliferative syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	autoimmune lymphoproliferative syndrome
+MONDO:0016537	MONDO:equivalentTo	OMIMPS:308240	lymphoproliferative syndrome	Lymphoproliferative syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	lymphoproliferative syndrome
 MONDO:0800353	MONDO:equivalentTo	OMIM:621567	congenital disorder of glycosylation, type Ibb	congenital disorder of glycosylation, type ibb	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	congenital disorder of glycosylation, type ibb
+MONDO:1060330	MONDO:equivalentTo	OMIMPS:601859	autoimmune lymphoproliferative syndrome	Autoimmune lymphoproliferative syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	autoimmune lymphoproliferative syndrome
 MONDO:0000022	MONDO:equivalentTo	ICD10CM:N39.44	nocturnal enuresis	Nocturnal enuresis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	nocturnal enuresis
 MONDO:0001711	MONDO:equivalentTo	ICD10CM:K76.82	hepatic encephalopathy	Hepatic encephalopathy	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	hepatic encephalopathy
 MONDO:0002571	MONDO:equivalentTo	ICD10CM:C83.390	primary central nervous system lymphoma	Primary central nervous system lymphoma	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	primary central nervous system lymphoma
@@ -41,6 +42,7 @@ MONDO:1060207	MONDO:equivalentTo	ICD10CM:N94.5	secondary dysmenorrhea	Secondary 
 MONDO:1060208	MONDO:equivalentTo	ICD10CM:N91.0	primary amenorrhea	Primary amenorrhea	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	primary amenorrhea
 MONDO:1060209	MONDO:equivalentTo	ICD10CM:N91.1	secondary amenorrhea	Secondary amenorrhea	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	secondary amenorrhea
 MONDO:0004762	MONDO:equivalentTo	icd11.foundation:2109588852	pelvic congestion syndrome	Pelvic congestion syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	pelvic congestion syndrome
+MONDO:0005776	MONDO:equivalentTo	icd11.foundation:263366843	gnathostomiasis	Gnathostomiasis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	gnathostomiasis
 MONDO:0006008	MONDO:equivalentTo	icd11.foundation:958752541	vestibular neuritis	Vestibular neuritis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	vestibular neuritis
 MONDO:0008006	MONDO:equivalentTo	icd11.foundation:1902386985	Moebius syndrome	Moebius syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	moebius syndrome
 MONDO:0008340	MONDO:equivalentTo	icd11.foundation:1561844189	congenital ptosis	Congenital ptosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	congenital ptosis
@@ -85,7 +87,7 @@ MONDO:0006330	MONDO:equivalentTo	Orphanet:730892	ossifying fibromyxoid tumor	Oss
 MONDO:0006793	MONDO:equivalentTo	Orphanet:715120	hyperpituitarism	Hyperpituitarism	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	hyperpituitarism
 MONDO:0014347	MONDO:equivalentTo	Orphanet:715640	Rothmund-Thomson syndrome type 3	Rothmund-Thomson syndrome type 3	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:615789
 MONDO:0014956	MONDO:equivalentTo	Orphanet:726700	Chitayat syndrome	Chitayat syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:617180
-MONDO:0017778	MONDO:equivalentTo	Orphanet:313	lamellar ichthyosis	Lamellar ichthyosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	lamellar ichthyosis
+MONDO:0017778	MONDO:equivalentTo	Orphanet:313	lamellar ichthyosis	Lamellar ichthyosis	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	umls:c5848247
 MONDO:0018045	MONDO:equivalentTo	Orphanet:3322	Hoyeraal-Hreidarsson syndrome	Hoyeraal-Hreidarsson syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	mesh:c536068
 MONDO:0018045	MONDO:equivalentTo	Orphanet:3322	Hoyeraal-Hreidarsson syndrome	Hoyeraal-Hreidarsson syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	umls:c1846142
 MONDO:0018341	MONDO:equivalentTo	Orphanet:397695	3q27.3 microdeletion syndrome	3q27.3 microdeletion syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	umls:c4749427
@@ -169,6 +171,8 @@ MONDO:0005676	MONDO:equivalentTo	DOID:5154	borna disease	borna disease	semapv:Le
 MONDO:0007315	MONDO:equivalentTo	DOID:0070648	cherubism	cherubism	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	mesh:d002636
 MONDO:0007437	MONDO:equivalentTo	DOID:0070707	dentin dysplasia type II	dentin dysplasia type II	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:125420
 MONDO:0007744	MONDO:equivalentTo	DOID:0111368	cholesterol-ester transfer protein deficiency	cholesterol-ester transfer protein deficiency	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	cholesterol-ester transfer protein deficiency
+MONDO:0007931	MONDO:equivalentTo	DOID:0070857	vitelliform macular dystrophy 2	vitelliform macular dystrophy 2	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:153700
+MONDO:0007933	MONDO:equivalentTo	DOID:0070856	vitelliform macular dystrophy 1	vitelliform macular dystrophy 1	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:153840
 MONDO:0008715	MONDO:equivalentTo	DOID:0051102	acrofrontofacionasal dysostosis	acrofrontofacionasal dysostosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	acrofrontofacionasal dysostosis
 MONDO:0009165	MONDO:equivalentTo	DOID:0061355	Aicardi-Goutieres syndrome 1	Aicardi-Goutieres syndrome 1	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:225750
 MONDO:0009374	MONDO:equivalentTo	DOID:0051100	hydroxyprolinemia	hydroxyprolinemia	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:237000
@@ -185,13 +189,19 @@ MONDO:0014007	MONDO:equivalentTo	DOID:0061360	Aicardi-Goutieres syndrome 6	Aicar
 MONDO:0014124	MONDO:equivalentTo	DOID:0061346	Adams-Oliver syndrome 4	Adams-Oliver syndrome 4	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:615297
 MONDO:0014367	MONDO:equivalentTo	DOID:0061361	Aicardi-Goutieres syndrome 7	Aicardi-Goutieres syndrome 7	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:615846
 MONDO:0014459	MONDO:equivalentTo	DOID:0061347	Adams-Oliver syndrome 5	Adams-Oliver syndrome 5	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:616028
+MONDO:0014508	MONDO:equivalentTo	DOID:0070859	vitelliform macular dystrophy 4	vitelliform macular dystrophy 4	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:616151
+MONDO:0014509	MONDO:equivalentTo	DOID:0070860	vitelliform macular dystrophy 5	vitelliform macular dystrophy 5	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:616152
 MONDO:0014703	MONDO:equivalentTo	DOID:0061348	Adams-Oliver syndrome 6	Adams-Oliver syndrome 6	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:616589
 MONDO:0014885	MONDO:equivalentTo	DOID:0061300	Hermansky-Pudlak syndrome 10	Hermansky-Pudlak syndrome 10	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	hermansky-pudlak syndrome type 10
 MONDO:0016349	MONDO:equivalentTo	DOID:0070681	congenital hydrocephalus	congenital hydrocephalus	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	icd10cm:q03
 MONDO:0016349	MONDO:equivalentTo	DOID:0070681	congenital hydrocephalus	congenital hydrocephalus	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omimps:236600
+MONDO:0016392	MONDO:equivalentTo	DOID:0070855	cerebellar hypoplasia-tapetoretinal degeneration syndrome	cerebellar hypoplasia-tapetoretinal degeneration syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	cerebellar hypoplasia-tapetoretinal degeneration syndrome
+MONDO:0016537	MONDO:equivalentTo	DOID:0060704	lymphoproliferative syndrome	lymphoproliferative syndrome	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	lymphoproliferative syndrome
 MONDO:0018955	MONDO:equivalentTo	DOID:0081463	recurrent respiratory papillomatosis	recurrent respiratory papillomatosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	recurrent respiratory papillomatosis
 MONDO:0024506	MONDO:equivalentTo	DOID:0061344	Adams-Oliver syndrome 1	Adams-Oliver syndrome 1	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:100300
+MONDO:0024561	MONDO:equivalentTo	DOID:0070858	vitelliform macular dystrophy 3	vitelliform macular dystrophy 3	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:608161
 MONDO:0025690	MONDO:equivalentTo	DOID:0070831	microcephaly, epilepsy, and diabetes syndrome 2	microcephaly, epilepsy, and diabetes syndrome 2	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619278
+MONDO:0030010	MONDO:equivalentTo	DOID:0061440	hypogonadotropic hypogonadism 25 with anosmia	hypogonadotropic hypogonadism 25 with anosmia	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:618841
 MONDO:0030353	MONDO:equivalentTo	DOID:0061341	Joubert syndrome 38	Joubert syndrome 38	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619476
 MONDO:0030361	MONDO:equivalentTo	DOID:0061362	Aicardi-Goutieres syndrome 8	Aicardi-Goutieres syndrome 8	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619486
 MONDO:0030362	MONDO:equivalentTo	DOID:0061363	Aicardi-Goutieres syndrome 9	Aicardi-Goutieres syndrome 9	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619487
@@ -200,9 +210,14 @@ MONDO:0030462	MONDO:equivalentTo	DOID:0061343	Joubert syndrome 40	Joubert syndro
 MONDO:0030465	MONDO:equivalentTo	DOID:0061366	cataract 49	cataract 49	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619593
 MONDO:0030471	MONDO:equivalentTo	DOID:0061292	Galloway-Mowat syndrome 9	Galloway-Mowat syndrome 9	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619603
 MONDO:0030476	MONDO:equivalentTo	DOID:0061293	Galloway-Mowat syndrome 10	Galloway-Mowat syndrome 10	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619609
+MONDO:0030534	MONDO:equivalentTo	DOID:0061441	hypogonadotropic hypogonadism 26 with or without anosmia	hypogonadotropic hypogonadism 26 with or without anosmia	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619718
+MONDO:0030684	MONDO:equivalentTo	DOID:0061439	hypogonadotropic hypogonadism 27 without anosmia	hypogonadotropic hypogonadism 27 without anosmia	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619755
 MONDO:0030819	MONDO:equivalentTo	DOID:0070703	meckel syndrome 14	Meckel syndrome 14	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619879
+MONDO:0030872	MONDO:equivalentTo	DOID:0061443	frontotemporal dementia and/or amyotrophic lateral sclerosis 8	frontotemporal dementia and/or amyotrophic lateral sclerosis 8	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619132
+MONDO:0030875	MONDO:equivalentTo	DOID:0061442	frontotemporal dementia and/or amyotrophic lateral sclerosis 5	frontotemporal dementia and/or amyotrophic lateral sclerosis 5	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619141
 MONDO:0030903	MONDO:equivalentTo	DOID:0061301	Hermansky-Pudlak syndrome 11	Hermansky-Pudlak syndrome 11	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	hermansky-pudlak syndrome type 11
 MONDO:0030933	MONDO:equivalentTo	DOID:0061340	Joubert syndrome 37	Joubert syndrome 37	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619185
+MONDO:0030941	MONDO:equivalentTo	DOID:0061435	erythrokeratodermia variabilis et progressiva 7	erythrokeratodermia variabilis et progressiva 7	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619209
 MONDO:0031009	MONDO:equivalentTo	DOID:0061332	Glanzmann thrombasthenia 2	Glanzmann thrombasthenia 2	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:619267
 MONDO:0031071	MONDO:equivalentTo	DOID:0061409	Diamond-Blackfan anemia 21	Diamond-Blackfan anemia 21	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620072
 MONDO:0031481	MONDO:equivalentTo	DOID:0070830	microcephaly, epilepsy, and diabetes syndrome 1	microcephaly, epilepsy, and diabetes syndrome 1	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:614231
@@ -241,6 +256,8 @@ MONDO:0957780	MONDO:equivalentTo	DOID:0051083	developmental and epileptic enceph
 MONDO:0957812	MONDO:equivalentTo	DOID:0051084	developmental and epileptic encephalopathy 112	developmental and epileptic encephalopathy 112	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620537
 MONDO:0957961	MONDO:equivalentTo	DOID:0061323	oocyte/zygote/embryo maturation arrest 21	oocyte/zygote/embryo maturation arrest 21	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620610
 MONDO:0957992	MONDO:equivalentTo	DOID:0061400	combined oxidative phosphorylation deficiency 59	combined oxidative phosphorylation deficiency 59	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620646
+MONDO:0958326	MONDO:equivalentTo	DOID:0070870	macular dystrophy with or without cone dysfunction	macular dystrophy with or without cone dysfunction	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620762
+MONDO:0958329	MONDO:equivalentTo	DOID:0070867	Jeffries-Lakhani neurodevelopmental syndrome	Jeffries-Lakhani neurodevelopmental syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620771
 MONDO:0958330	MONDO:equivalentTo	DOID:0051085	developmental and epileptic encephalopathy 113	developmental and epileptic encephalopathy 113	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620772
 MONDO:0958331	MONDO:equivalentTo	DOID:0051086	developmental and epileptic encephalopathy 114	developmental and epileptic encephalopathy 114	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620774
 MONDO:0968946	MONDO:equivalentTo	DOID:0051087	developmental and epileptic encephalopathy 115	developmental and epileptic encephalopathy 115	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620783
@@ -254,8 +271,11 @@ MONDO:0971179	MONDO:equivalentTo	DOID:0070845	arterial tortuosity-bone fragility
 MONDO:0975799	MONDO:equivalentTo	DOID:0070850	brain malformation renal syndrome	brain malformation renal syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620943
 MONDO:0975806	MONDO:equivalentTo	DOID:0070737	multiple mitochondrial dysfunctions syndrome 10	multiple mitochondrial dysfunctions syndrome 10	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620960
 MONDO:0975835	MONDO:equivalentTo	DOID:0070851	bronchiectasis and nasal polyposis	bronchiectasis and nasal polyposis	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620984
+MONDO:0975836	MONDO:equivalentTo	DOID:0070868	Karayol-Borroto-Haghshenas neurodevelopmental syndrome	Karayol-Borroto-Haghshenas neurodevelopmental syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:620985
 MONDO:0975842	MONDO:equivalentTo	DOID:0070725	spermatogenic failure 96	spermatogenic failure 96	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621001
+MONDO:0975952	MONDO:equivalentTo	DOID:0061396	cerebral cavernous malformation 5	cerebral cavernous malformation 5	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621032
 MONDO:0975958	MONDO:equivalentTo	DOID:0070726	spermatogenic failure 97	spermatogenic failure 97	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621057
+MONDO:0976124	MONDO:equivalentTo	DOID:0070866	intellectual developmental disorder with polymicrogyria and seizures	intellectual developmental disorder with polymicrogyria and seizures	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621021
 MONDO:0976127	MONDO:equivalentTo	DOID:0070805	Muggenthaler-Chowdhury-Chioza syndrome	Muggenthaler-Chowdhury-Chioza syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621063
 MONDO:0976131	MONDO:equivalentTo	DOID:0070812	neurodevelopmental disorder with hypotonia, poor growth, dysmorphic facies, and agammaglobulinemia	neurodevelopmental disorder with hypotonia, poor growth, dysmorphic facies, and agammaglobulinemia	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621068
 MONDO:0976136	MONDO:equivalentTo	DOID:0070821	ocular pterygium-digital keloid dysplasia syndrome	ocular pterygium-digital keloid dysplasia syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621091
@@ -275,6 +295,7 @@ MONDO:0978301	MONDO:equivalentTo	DOID:0070810	neurodevelopmental disorder with d
 MONDO:0978302	MONDO:equivalentTo	DOID:0070729	spermatogenic failure 100	spermatogenic failure 100	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621209
 MONDO:0978303	MONDO:equivalentTo	DOID:0070801	Li-Takada-Miyake syndrome	Li-Takada-Miyake syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621212
 MONDO:0979227	MONDO:equivalentTo	DOID:0070794	Guillouet-Gordon syndrome	Guillouet-Gordon syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621220
+MONDO:0979228	MONDO:equivalentTo	DOID:0061421	ectodermal dysplasia 17 with or without limb malformations	ectodermal dysplasia 17 with or without limb malformations	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621224
 MONDO:0979231	MONDO:equivalentTo	DOID:0061325	oocyte/zygote/embryo maturation arrest 23	oocyte/zygote/embryo maturation arrest 23	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621231
 MONDO:0979232	MONDO:equivalentTo	DOID:0061326	oocyte/zygote/embryo maturation arrest 24	oocyte/zygote/embryo maturation arrest 24	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621232
 MONDO:0979234	MONDO:equivalentTo	DOID:0070796	ICHAD syndrome	ICHAD syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621234
@@ -318,6 +339,7 @@ MONDO:0981164	MONDO:equivalentTo	DOID:0061299	retinitis pigmentosa 101	retinitis
 MONDO:0981165	MONDO:equivalentTo	DOID:0070700	Luo-Agrawal neurodevelopmental syndrome	Luo-Agrawal neurodevelopmental syndrome	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621552
 MONDO:1010200	MONDO:equivalentTo	DOID:0061318	oocyte/zygote/embryo maturation arrest 16	oocyte/zygote/embryo maturation arrest 16	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:617234
 MONDO:1060177	MONDO:equivalentTo	DOID:0051088	developmental and epileptic encephalopathy 119	developmental and epileptic encephalopathy 119	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621304
+MONDO:1060339	MONDO:equivalentTo	DOID:0070804	lung-brain developmental disorder	lung-brain developmental disorder	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:621645
 MONDO:8000015	MONDO:equivalentTo	DOID:0061369	46,XY sex reversal 11	46,XY sex reversal 11	semapv:LexicalMatching	oaklib	0.9411764705882352	skos:exactMatch	skos:exactMatch	omim:273250
 MONDO:0000088	MONDO:equivalentTo	ICD10WHO:E30.1	precocious puberty	Precocious puberty	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	precocious puberty
 MONDO:0000245	MONDO:equivalentTo	ICD10WHO:B35.5	tinea imbricata	Tinea imbricata	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	tinea imbricata
@@ -556,6 +578,7 @@ MONDO:0005767	MONDO:equivalentTo	ICD10WHO:A48.0	gas gangrene	Gas gangrene	semapv
 MONDO:0005771	MONDO:equivalentTo	ICD10WHO:K14.1	geographic tongue	Geographic tongue	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	geographic tongue
 MONDO:0005772	MONDO:equivalentTo	ICD10WHO:B48.3	geotrichosis	Geotrichosis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	geotrichosis
 MONDO:0005774	MONDO:equivalentTo	ICD10WHO:A24.0	glanders	Glanders	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	glanders
+MONDO:0005776	MONDO:equivalentTo	ICD10WHO:B83.1	gnathostomiasis	Gnathostomiasis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	gnathostomiasis
 MONDO:0005802	MONDO:equivalentTo	ICD10WHO:B71.0	hymenolepiasis	Hymenolepiasis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	hymenolepiasis
 MONDO:0005820	MONDO:equivalentTo	ICD10WHO:A96.2	Lassa fever	Lassa fever	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	lassa fever
 MONDO:0005832	MONDO:equivalentTo	ICD10WHO:I89.1	lymphangitis	Lymphangitis	semapv:LexicalMatching	oaklib	0.8497788951776651	rdfs:label	rdfs:label	lymphangitis

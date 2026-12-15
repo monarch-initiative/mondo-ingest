@@ -2,7 +2,7 @@
 
 **IRI:** http://purl.obolibrary.org/obo/mondo/sources/ordo.owl
 
-**Version IRI:** http://purl.obolibrary.org/obo/mondo/sources/2026-11-18/ordo.owl
+**Version IRI:** http://purl.obolibrary.org/obo/mondo/sources/2026-12-15/ordo.owl
 
 ### Entities and axioms
 

@@ -134,7 +134,6 @@ MONDO:0000936	syphilitic meningitis	MONDO:0006670	DOID:10073	DOID:9470	bacterial
 MONDO:0000937	syphilitic encephalitis	MONDO:0019956	DOID:10081	DOID:9588	encephalitis
 MONDO:0000938	gastric leiomyoma	MONDO:0000385	DOID:10087	DOID:0050624	benign digestive system neoplasm
 MONDO:0000939	intracranial abscess	MONDO:0002602	DOID:10095	DOID:331	central nervous system disorder
-MONDO:0000944	cerebral artery occlusion	MONDO:0011057	DOID:10127	DOID:6713	cerebrovascular disorder
 MONDO:0000951	thymus lymphoma	MONDO:0005062	DOID:10146	DOID:0060058	lymphoma
 MONDO:0000952	cancer of long bone of lower limb	MONDO:0002129	DOID:10149	DOID:184	bone cancer
 MONDO:0000953	cancer of short bone of lower limb	MONDO:0002129	DOID:10151	DOID:184	bone cancer
@@ -1647,7 +1646,6 @@ MONDO:0010358	hypophosphatemic rickets, X-linked recessive	MONDO:0005520	DOID:00
 MONDO:0010371	Aland island eye disease	MONDO:0005328	DOID:0050630	DOID:5614	eye disorder
 MONDO:0010373	premature ovarian failure 2B	MONDO:0005387	DOID:0080859	DOID:5426	primary ovarian failure
 MONDO:0010378	X-linked hereditary sensory and autonomic neuropathy with hearing loss	MONDO:0005244	DOID:0111741	DOID:870	peripheral neuropathy
-MONDO:0010385	X-linked lymphoproliferative disease due to XIAP deficiency	MONDO:0016537	DOID:0060706	DOID:0060704	lymphoproliferative syndrome
 MONDO:0010395	phosphoribosylpyrophosphate synthetase superactivity	MONDO:0019052	DOID:0111260	DOID:655	inborn errors of metabolism
 MONDO:0010397	severe neonatal-onset encephalopathy with microcephaly	MONDO:0005560	DOID:0111932	DOID:936	brain disorder
 MONDO:0010399	chromosome Xp21 deletion syndrome	MONDO:0000761	DOID:0060427	DOID:0060388	syndrome caused by partial chromosomal deletion
@@ -1835,6 +1833,8 @@ MONDO:0011740	Carney-Stratakis syndrome	MONDO:0002254	DOID:0080533	DOID:225	synd
 MONDO:0011743	Alzheimer disease 4	MONDO:0000426	DOID:0110040	DOID:0050736	autosomal dominant disease
 MONDO:0011743	Alzheimer disease 4	MONDO:0004975	DOID:0110040	DOID:10652	Alzheimer disease
 MONDO:0011749	oculocutaneous albinism type 1B	MONDO:0018910	DOID:0070095	DOID:0050632	oculocutaneous albinism
+MONDO:0011759	Hurler-Scheie syndrome	MONDO:0001586	DOID:0111389	DOID:12802	mucopolysaccharidosis type 1
+MONDO:0011760	Scheie syndrome	MONDO:0001586	DOID:0060222	DOID:12802	mucopolysaccharidosis type 1
 MONDO:0011766	46,XY gonadal dysgenesis-motor and sensory neuropathy syndrome	MONDO:0001967	DOID:0051055	DOID:14447	gonadal dysgenesis
 MONDO:0011777	Alzheimer disease 8	MONDO:0004975	DOID:0110041	DOID:10652	Alzheimer disease
 MONDO:0011781	spinocerebellar ataxia type 17	MONDO:0020380	DOID:0050967	DOID:1441	autosomal dominant cerebellar ataxia
@@ -2270,8 +2270,8 @@ MONDO:0013939	peroxisome biogenesis disorder 7B	MONDO:0019234	DOID:0081436	DOID:
 MONDO:0013942	peroxisome biogenesis disorder 8A (Zellweger)	MONDO:0019609	DOID:0080483	DOID:905	Zellweger spectrum disorders
 MONDO:0013943	peroxisome biogenesis disorder 8B	MONDO:0006025	DOID:0081437	DOID:0050737	autosomal recessive disease
 MONDO:0013943	peroxisome biogenesis disorder 8B	MONDO:0019234	DOID:0081437	DOID:0080377	peroxisome biogenesis disorder
-MONDO:0013945	peroxisome biogenesis disorder 9B	MONDO:0006025	DOID:0081438	DOID:0050737	autosomal recessive disease
-MONDO:0013945	peroxisome biogenesis disorder 9B	MONDO:0019234	DOID:0081438	DOID:0080377	peroxisome biogenesis disorder
+MONDO:0013945	adult Refsum disease due to PEX7 defect	MONDO:0006025	DOID:0081438	DOID:0050737	autosomal recessive disease
+MONDO:0013945	adult Refsum disease due to PEX7 defect	MONDO:0019234	DOID:0081438	DOID:0080377	peroxisome biogenesis disorder
 MONDO:0013946	hypogonadotropic hypogonadism 15 with or without anosmia	MONDO:0018555	DOID:0090075	DOID:0090070	hypogonadotropic hypogonadism
 MONDO:0013948	peroxisome biogenesis disorder 10A (Zellweger)	MONDO:0019609	DOID:0080484	DOID:905	Zellweger spectrum disorders
 MONDO:0013949	peroxisome biogenesis disorder 11A (Zellweger)	MONDO:0019609	DOID:0080485	DOID:905	Zellweger spectrum disorders
@@ -2555,6 +2555,7 @@ MONDO:0016107	myotonic dystrophy	MONDO:0020121	DOID:450	DOID:9884	muscular dystr
 MONDO:0016162	bilateral frontal polymicrogyria	MONDO:0000087	DOID:0080921	DOID:0080918	polymicrogyria
 MONDO:0016239	cystinosis	MONDO:0002561	DOID:1064	DOID:3211	lysosomal storage disease
 MONDO:0016256	Hennekam syndrome	MONDO:0005833	DOID:0060366	DOID:75	lymphatic system disorder
+MONDO:0016318	progressive multifocal leukoencephalopathy	MONDO:0005108	DOID:643	DOID:934	viral infectious disease
 MONDO:0016367	dermatomyositis	MONDO:0005093	DOID:10223	DOID:37	skin disorder
 MONDO:0016367	dermatomyositis	MONDO:0021167	DOID:10223	DOID:633	myositis disease
 MONDO:0016390	familial hypoparathyroidism	MONDO:0001220	DOID:0111387	DOID:11199	hypoparathyroidism
@@ -3076,7 +3077,6 @@ MONDO:0002357	hepatic flexure cancer	MONDO:0021063	ICD10CM:C18.3	ICD10CM:C18	mal
 MONDO:0002425	rectosigmoid junction cancer	MONDO:0002516	ICD10CM:C19	ICD10CM:C15-C26	digestive system cancer
 MONDO:0002428	protozoa infectious disease	MONDO:0005550	ICD10CM:B50-B64	ICD10CM:A00-B99	infectious disease
 MONDO:0002516	digestive system cancer	MONDO:0005070	ICD10CM:C15-C26	ICD10CM:C00-D49	neoplasm
-MONDO:0002679	cerebral infarction	MONDO:0011057	ICD10CM:I63	ICD10CM:I60-I69	cerebrovascular disorder
 MONDO:0002875	parasitic ectoparasitic infectious disease	MONDO:0005550	ICD10CM:B85-B89	ICD10CM:A00-B99	infectious disease
 MONDO:0002898	skin cancer	MONDO:0005070	ICD10CM:C43-C44	ICD10CM:C00-D49	neoplasm
 MONDO:0002912	brainstem cancer	MONDO:0001657	ICD10CM:C71.7	ICD10CM:C71	brain cancer
@@ -3163,6 +3163,8 @@ MONDO:0009756	Niemann-Pick disease type A	MONDO:0001982	ICD10CM:E75.240	ICD10CM:
 MONDO:0010138	thyrotoxicosis	MONDO:0003240	ICD10CM:E05	ICD10CM:E00-E07	thyroid gland disorder
 MONDO:0010811	benign prostatic hyperplasia	MONDO:0003150	ICD10CM:N40	ICD10CM:N40-N53	male reproductive system disorder
 MONDO:0011728	benign essential blepharospasm	MONDO:0003441	ICD10CM:G24.5	ICD10CM:G24	dystonic disorder
+MONDO:0011759	Hurler-Scheie syndrome	MONDO:0001586	ICD10CM:E76.02	ICD10CM:E76.0	mucopolysaccharidosis type 1
+MONDO:0011760	Scheie syndrome	MONDO:0001586	ICD10CM:E76.03	ICD10CM:E76.0	mucopolysaccharidosis type 1
 MONDO:0011871	Niemann-Pick disease type B	MONDO:0001982	ICD10CM:E75.241	ICD10CM:E75.24	Niemann-Pick disease
 MONDO:0012883	acute promyelocytic leukemia	MONDO:0004643	ICD10CM:C92.4	ICD10CM:C92	myeloid leukemia
 MONDO:0013433	primary sclerosing cholangitis	MONDO:0004789	ICD10CM:K83.01	ICD10CM:K83.0	cholangitis
@@ -3673,7 +3675,6 @@ MONDO:0006288	malignant adrenal gland pheochromocytoma	MONDO:0003606	NCIT:C4220	
 MONDO:0006292	malignant mesothelioma	MONDO:0006856	NCIT:C4456	NCIT:C3786	mesothelial neoplasm
 MONDO:0006311	myelodysplastic/myeloproliferative neoplasm	MONDO:0005170	NCIT:C27262	NCIT:C9290	myeloid neoplasm
 MONDO:0006311	myelodysplastic/myeloproliferative neoplasm	MONDO:0021138	NCIT:C27262	NCIT:C35501	bone marrow cancer
-MONDO:0006329	olfactory neuroblastoma	MONDO:0005072	NCIT:C3789	NCIT:C3270	neuroblastoma
 MONDO:0006362	peritoneal mesothelioma	MONDO:0006856	NCIT:C7633	NCIT:C3786	mesothelial neoplasm
 MONDO:0006383	primary cutaneous diffuse large B-cell lymphoma, Leg type	MONDO:0017595	NCIT:C45194	NCIT:C178541	aggressive B-cell non-Hodgkin lymphoma
 MONDO:0006386	primary peritoneal serous adenocarcinoma	MONDO:0005278	NCIT:C40023	NCIT:C40101	serous adenocarcinoma
@@ -3808,6 +3809,7 @@ MONDO:0044794	benign melanocytic skin nevus	MONDO:0021583	NCIT:C7571	NCIT:C7161	
 MONDO:0044881	hematopoietic and lymphoid cell neoplasm	MONDO:0005570	NCIT:C27134	NCIT:C26323	hematologic disorder
 MONDO:0044919	malignant renal pelvis neoplasm	MONDO:0006295	NCIT:C7525	NCIT:C192668	malignant urinary system neoplasm
 MONDO:0045068	minor salivary gland adenoid cystic carcinoma	MONDO:0045069	NCIT:C5936	NCIT:C5957	minor salivary gland carcinoma
+MONDO:0056815	liver adenosquamous carcinoma	MONDO:0006074	NCIT:C118630	NCIT:C3727	adenosquamous carcinoma
 MONDO:0056815	liver adenosquamous carcinoma	MONDO:0018531	NCIT:C118630	NCIT:C7927	carcinoma of liver and intrahepatic biliary tract
 MONDO:0056817	rectal adenosquamous carcinoma	MONDO:0044937	NCIT:C43594	NCIT:C9382	rectal carcinoma
 MONDO:0056818	skin adenosquamous carcinoma	MONDO:0002656	NCIT:C54250	NCIT:C4914	skin carcinoma
@@ -3838,7 +3840,6 @@ MONDO:0850450	mixed phenotype acute leukemia with MLL rearranged	MONDO:0020743	N
 MONDO:0850451	mixed phenotype acute leukemia, B/myeloid	MONDO:0020743	NCIT:C82212	NCIT:C82179	mixed phenotype acute leukemia
 MONDO:0850452	mixed phenotype acute leukemia,T/myeloid	MONDO:0020743	NCIT:C82213	NCIT:C82179	mixed phenotype acute leukemia
 MONDO:0859597	cns neuroblastoma with FOXR2 activation	MONDO:0002071	NCIT:C186547	NCIT:C4964	supratentorial cancer
-MONDO:0859597	cns neuroblastoma with FOXR2 activation	MONDO:0005072	NCIT:C186547	NCIT:C3270	neuroblastoma
 MONDO:0859749	grade III lymphomatoid granulomatosis	MONDO:0017595	NCIT:C7933	NCIT:C178541	aggressive B-cell non-Hodgkin lymphoma
 MONDO:0859749	grade III lymphomatoid granulomatosis	MONDO:0018905	NCIT:C7933	NCIT:C8851	diffuse large B-cell lymphoma
 MONDO:0956981	astrocytoma, IDH-mutant, grade 4	MONDO:0016680	NCIT:C167335	NCIT:C102897	high grade astrocytic tumor
@@ -4009,7 +4010,6 @@ MONDO:0010349	ovarian dysgenesis 2	MONDO:0019852	OMIM:300510	OMIMPS:311360	inher
 MONDO:0010358	hypophosphatemic rickets, X-linked recessive	MONDO:0000044	OMIM:300554	OMIMPS:193100	hereditary hypophosphatemic rickets
 MONDO:0010360	Parkinson disease 12	MONDO:0005180	OMIM:300557	OMIMPS:168600	Parkinson disease
 MONDO:0010378	X-linked hereditary sensory and autonomic neuropathy with hearing loss	MONDO:0020768	OMIM:300614	OMIMPS:304500	X-linked deafness
-MONDO:0010385	X-linked lymphoproliferative disease due to XIAP deficiency	MONDO:0016537	OMIM:300635	OMIMPS:308240	lymphoproliferative syndrome
 MONDO:0010386	immunodeficiency 33	MONDO:0021094	OMIM:300636	OMIMPS:300755	immunodeficiency disease
 MONDO:0010401	X-linked myopathy with postural muscle atrophy	MONDO:0016830	OMIM:300696	OMIMPS:310300	Emery-Dreifuss muscular dystrophy
 MONDO:0010417	syndromic X-linked intellectual disability Najm type	MONDO:0020119	OMIM:300749	OMIMPS:309510	X-linked syndromic intellectual disability
@@ -4429,7 +4429,7 @@ MONDO:0013938	peroxisome biogenesis disorder 7A (Zellweger)	MONDO:0019234	OMIM:6
 MONDO:0013939	peroxisome biogenesis disorder 7B	MONDO:0019234	OMIM:614873	OMIMPS:214100	peroxisome biogenesis disorder
 MONDO:0013942	peroxisome biogenesis disorder 8A (Zellweger)	MONDO:0019234	OMIM:614876	OMIMPS:214100	peroxisome biogenesis disorder
 MONDO:0013943	peroxisome biogenesis disorder 8B	MONDO:0019234	OMIM:614877	OMIMPS:214100	peroxisome biogenesis disorder
-MONDO:0013945	peroxisome biogenesis disorder 9B	MONDO:0019234	OMIM:614879	OMIMPS:214100	peroxisome biogenesis disorder
+MONDO:0013945	adult Refsum disease due to PEX7 defect	MONDO:0019234	OMIM:614879	OMIMPS:214100	peroxisome biogenesis disorder
 MONDO:0013946	hypogonadotropic hypogonadism 15 with or without anosmia	MONDO:0018555	OMIM:614880	OMIMPS:147950	hypogonadotropic hypogonadism
 MONDO:0013948	peroxisome biogenesis disorder 10A (Zellweger)	MONDO:0019234	OMIM:614882	OMIMPS:214100	peroxisome biogenesis disorder
 MONDO:0013949	peroxisome biogenesis disorder 11A (Zellweger)	MONDO:0019234	OMIM:614883	OMIMPS:214100	peroxisome biogenesis disorder
@@ -4671,7 +4671,6 @@ MONDO:0024528	progressive external ophthalmoplegia with mitochondrial DNA deleti
 MONDO:0024534	Dowling-Degos disease 1	MONDO:0000118	OMIM:179850	OMIMPS:179850	reticulate pigment disorder
 MONDO:0024543	brittle cornea syndrome 1	MONDO:0020066	OMIM:229200	OMIMPS:130000	Ehlers-Danlos syndrome
 MONDO:0024548	peeling skin syndrome 1	MONDO:0019347	OMIM:270300	OMIMPS:270300	peeling skin syndrome
-MONDO:0024551	X-linked lymphoproliferative disease due to SH2D1A deficiency	MONDO:0016537	OMIM:308240	OMIMPS:308240	lymphoproliferative syndrome
 MONDO:0024551	X-linked lymphoproliferative disease due to SH2D1A deficiency	MONDO:0021094	OMIM:308240	OMIMPS:300755	immunodeficiency disease
 MONDO:0024552	linear skin defects with multiple congenital anomalies 1	MONDO:0016073	OMIM:309801	OMIMPS:309800	syndromic microphthalmia
 MONDO:0024555	megalencephalic leukoencephalopathy with subcortical cysts 1	MONDO:0000137	OMIM:604004	OMIMPS:604004	leukoencephalopathy, megalencephalic
@@ -5014,6 +5013,8 @@ MONDO:0011670	Ehlers-Danlos syndrome due to tenascin-X deficiency	MONDO:0020066	
 MONDO:0011698	glycine N-methyltransferase deficiency	MONDO:0019222	Orphanet:289891	Orphanet:79173	inborn disorder of methionine cycle and sulfur amino acid metabolism
 MONDO:0011717	hyperinsulinism-hyperammonemia syndrome	MONDO:0004739	Orphanet:35878	Orphanet:79167	urea cycle disorder
 MONDO:0011749	oculocutaneous albinism type 1B	MONDO:0018135	Orphanet:79434	Orphanet:352731	oculocutaneous albinism type 1
+MONDO:0011759	Hurler-Scheie syndrome	MONDO:0001586	Orphanet:93476	Orphanet:579	mucopolysaccharidosis type 1
+MONDO:0011760	Scheie syndrome	MONDO:0001586	Orphanet:93474	Orphanet:579	mucopolysaccharidosis type 1
 MONDO:0011790	Amish lethal microcephaly	MONDO:0017578	Orphanet:99742	Orphanet:298644	disorder of thiamine metabolism and transport
 MONDO:0011797	infantile-onset ascending hereditary spastic paralysis	MONDO:0024257	Orphanet:293168	Orphanet:98505	hereditary motor neuron disease
 MONDO:0011841	biotin-responsive basal ganglia disease	MONDO:0017578	Orphanet:199348	Orphanet:298644	disorder of thiamine metabolism and transport

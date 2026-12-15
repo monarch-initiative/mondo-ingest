@@ -134,7 +134,6 @@ MONDO:0000936	syphilitic meningitis	MONDO:0006670	DOID:10073	DOID:9470	bacterial
 MONDO:0000937	syphilitic encephalitis	MONDO:0019956	DOID:10081	DOID:9588	encephalitis
 MONDO:0000938	gastric leiomyoma	MONDO:0000385	DOID:10087	DOID:0050624	benign digestive system neoplasm
 MONDO:0000939	intracranial abscess	MONDO:0002602	DOID:10095	DOID:331	central nervous system disorder
-MONDO:0000944	cerebral artery occlusion	MONDO:0011057	DOID:10127	DOID:6713	cerebrovascular disorder
 MONDO:0000951	thymus lymphoma	MONDO:0005062	DOID:10146	DOID:0060058	lymphoma
 MONDO:0000952	cancer of long bone of lower limb	MONDO:0002129	DOID:10149	DOID:184	bone cancer
 MONDO:0000953	cancer of short bone of lower limb	MONDO:0002129	DOID:10151	DOID:184	bone cancer
@@ -1647,7 +1646,6 @@ MONDO:0010358	hypophosphatemic rickets, X-linked recessive	MONDO:0005520	DOID:00
 MONDO:0010371	Aland island eye disease	MONDO:0005328	DOID:0050630	DOID:5614	eye disorder
 MONDO:0010373	premature ovarian failure 2B	MONDO:0005387	DOID:0080859	DOID:5426	primary ovarian failure
 MONDO:0010378	X-linked hereditary sensory and autonomic neuropathy with hearing loss	MONDO:0005244	DOID:0111741	DOID:870	peripheral neuropathy
-MONDO:0010385	X-linked lymphoproliferative disease due to XIAP deficiency	MONDO:0016537	DOID:0060706	DOID:0060704	lymphoproliferative syndrome
 MONDO:0010395	phosphoribosylpyrophosphate synthetase superactivity	MONDO:0019052	DOID:0111260	DOID:655	inborn errors of metabolism
 MONDO:0010397	severe neonatal-onset encephalopathy with microcephaly	MONDO:0005560	DOID:0111932	DOID:936	brain disorder
 MONDO:0010399	chromosome Xp21 deletion syndrome	MONDO:0000761	DOID:0060427	DOID:0060388	syndrome caused by partial chromosomal deletion
@@ -1835,6 +1833,8 @@ MONDO:0011740	Carney-Stratakis syndrome	MONDO:0002254	DOID:0080533	DOID:225	synd
 MONDO:0011743	Alzheimer disease 4	MONDO:0000426	DOID:0110040	DOID:0050736	autosomal dominant disease
 MONDO:0011743	Alzheimer disease 4	MONDO:0004975	DOID:0110040	DOID:10652	Alzheimer disease
 MONDO:0011749	oculocutaneous albinism type 1B	MONDO:0018910	DOID:0070095	DOID:0050632	oculocutaneous albinism
+MONDO:0011759	Hurler-Scheie syndrome	MONDO:0001586	DOID:0111389	DOID:12802	mucopolysaccharidosis type 1
+MONDO:0011760	Scheie syndrome	MONDO:0001586	DOID:0060222	DOID:12802	mucopolysaccharidosis type 1
 MONDO:0011766	46,XY gonadal dysgenesis-motor and sensory neuropathy syndrome	MONDO:0001967	DOID:0051055	DOID:14447	gonadal dysgenesis
 MONDO:0011777	Alzheimer disease 8	MONDO:0004975	DOID:0110041	DOID:10652	Alzheimer disease
 MONDO:0011781	spinocerebellar ataxia type 17	MONDO:0020380	DOID:0050967	DOID:1441	autosomal dominant cerebellar ataxia
@@ -2270,8 +2270,8 @@ MONDO:0013939	peroxisome biogenesis disorder 7B	MONDO:0019234	DOID:0081436	DOID:
 MONDO:0013942	peroxisome biogenesis disorder 8A (Zellweger)	MONDO:0019609	DOID:0080483	DOID:905	Zellweger spectrum disorders
 MONDO:0013943	peroxisome biogenesis disorder 8B	MONDO:0006025	DOID:0081437	DOID:0050737	autosomal recessive disease
 MONDO:0013943	peroxisome biogenesis disorder 8B	MONDO:0019234	DOID:0081437	DOID:0080377	peroxisome biogenesis disorder
-MONDO:0013945	peroxisome biogenesis disorder 9B	MONDO:0006025	DOID:0081438	DOID:0050737	autosomal recessive disease
-MONDO:0013945	peroxisome biogenesis disorder 9B	MONDO:0019234	DOID:0081438	DOID:0080377	peroxisome biogenesis disorder
+MONDO:0013945	adult Refsum disease due to PEX7 defect	MONDO:0006025	DOID:0081438	DOID:0050737	autosomal recessive disease
+MONDO:0013945	adult Refsum disease due to PEX7 defect	MONDO:0019234	DOID:0081438	DOID:0080377	peroxisome biogenesis disorder
 MONDO:0013946	hypogonadotropic hypogonadism 15 with or without anosmia	MONDO:0018555	DOID:0090075	DOID:0090070	hypogonadotropic hypogonadism
 MONDO:0013948	peroxisome biogenesis disorder 10A (Zellweger)	MONDO:0019609	DOID:0080484	DOID:905	Zellweger spectrum disorders
 MONDO:0013949	peroxisome biogenesis disorder 11A (Zellweger)	MONDO:0019609	DOID:0080485	DOID:905	Zellweger spectrum disorders
@@ -2555,6 +2555,7 @@ MONDO:0016107	myotonic dystrophy	MONDO:0020121	DOID:450	DOID:9884	muscular dystr
 MONDO:0016162	bilateral frontal polymicrogyria	MONDO:0000087	DOID:0080921	DOID:0080918	polymicrogyria
 MONDO:0016239	cystinosis	MONDO:0002561	DOID:1064	DOID:3211	lysosomal storage disease
 MONDO:0016256	Hennekam syndrome	MONDO:0005833	DOID:0060366	DOID:75	lymphatic system disorder
+MONDO:0016318	progressive multifocal leukoencephalopathy	MONDO:0005108	DOID:643	DOID:934	viral infectious disease
 MONDO:0016367	dermatomyositis	MONDO:0005093	DOID:10223	DOID:37	skin disorder
 MONDO:0016367	dermatomyositis	MONDO:0021167	DOID:10223	DOID:633	myositis disease
 MONDO:0016390	familial hypoparathyroidism	MONDO:0001220	DOID:0111387	DOID:11199	hypoparathyroidism

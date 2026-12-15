@@ -9,7 +9,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/mondo/external/nord.robot.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/mondo/external/2026-11-18/nord.robot.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/mondo/external/2026-12-15/nord.robot.owl"/>
     </owl:Ontology>
     
 
@@ -32610,29 +32610,29 @@
     <!-- http://purl.obolibrary.org/obo/MONDO_0009567 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0009567">
-        <oboInOwl:hasDbXref>NORD:1406</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym>Marshall Smith Syndrome</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasDbXref>NORD:868</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>Marinesco-Sjögren Syndrome</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0009567"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>NORD:1406</owl:annotatedTarget>
+        <owl:annotatedTarget>NORD:868</owl:annotatedTarget>
         <oboInOwl:source>MONDO:NORD</oboInOwl:source>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0009567"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>Marshall Smith Syndrome</owl:annotatedTarget>
+        <owl:annotatedTarget>Marinesco-Sjögren Syndrome</owl:annotatedTarget>
         <obo:OMO_0002001>https://w3id.org/information-resource-registry/nord</obo:OMO_0002001>
-        <oboInOwl:hasDbXref>NORD:1406</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>NORD:868</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0009567"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#inSubset"/>
         <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
         <oboInOwl:source>MONDO:NORD</oboInOwl:source>
-        <oboInOwl:source>NORD:1406</oboInOwl:source>
+        <oboInOwl:source>NORD:868</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -125675,29 +125675,13 @@
     <!-- http://purl.obolibrary.org/obo/MONDO_0019514 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0019514">
-        <oboInOwl:hasDbXref>NORD:879</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym>Budd Chiari Syndrome</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0019514"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>NORD:879</owl:annotatedTarget>
-        <oboInOwl:source>MONDO:NORD</oboInOwl:source>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0019514"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>Budd Chiari Syndrome</owl:annotatedTarget>
-        <obo:OMO_0002001>https://w3id.org/information-resource-registry/nord</obo:OMO_0002001>
-        <oboInOwl:hasDbXref>NORD:879</oboInOwl:hasDbXref>
-    </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0019514"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#inSubset"/>
         <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
         <oboInOwl:source>MONDO:NORD</oboInOwl:source>
-        <oboInOwl:source>NORD:879</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -153687,6 +153671,20 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MONDO_0850066 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0850066">
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0850066"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#inSubset"/>
+        <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+        <oboInOwl:source>MONDO:NORD</oboInOwl:source>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MONDO_0850067 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0850067">
@@ -154327,6 +154325,20 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MONDO_0975882 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0975882">
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_0975882"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#inSubset"/>
+        <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+        <oboInOwl:source>MONDO:NORD</oboInOwl:source>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MONDO_0975898 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0975898">
@@ -154461,6 +154473,20 @@
         <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
         <oboInOwl:source>MONDO:NORD</oboInOwl:source>
         <oboInOwl:source>NORD:2032</oboInOwl:source>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MONDO_1060111 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_1060111">
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MONDO_1060111"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#inSubset"/>
+        <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/mondo#nord_rare"/>
+        <oboInOwl:source>MONDO:NORD</oboInOwl:source>
     </owl:Axiom>
     
 
