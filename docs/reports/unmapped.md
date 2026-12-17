@@ -6,8 +6,8 @@
 | [ICD11FOUNDATION](./unmapped_icd11foundation.md) | 57,874      | 0              | 5,775            | 5,773                     | 52,099                                    | 4,594                     | 47,505                      | 91.2%                     |
 | [NCIT](./unmapped_ncit.md)                       | 209,933     | 186,872        | 5,614            | 5,608                     | 17,447                                    | 3,811                     | 13,636                      | 78.2%                     |
 | [ORDO](./unmapped_ordo.md)                       | 16,349      | 6,591          | 1,557            | 1,277                     | 9,758                                     | 9,296                     | 462                         | 4.7%                      |
-| [DOID](./unmapped_doid.md)                       | 14,939      | 2,700          | 2,520            | 2,499                     | 12,238                                    | 11,877                    | 361                         | 2.9%                      |
-| [OMIM](./unmapped_omim.md)                       | 30,396      | 19,924         | 1,385            | 1,335                     | 9,091                                     | 9,013                     | 78                          | 0.9%                      |
+| [DOID](./unmapped_doid.md)                       | 14,988      | 2,700          | 2,520            | 2,500                     | 12,287                                    | 11,876                    | 411                         | 3.3%                      |
+| [OMIM](./unmapped_omim.md)                       | 30,416      | 19,940         | 1,386            | 1,335                     | 9,094                                     | 9,012                     | 82                          | 0.9%                      |
 
 `Ontology`: Name of ontology  
 `Tot terms`: Total terms in ontology  

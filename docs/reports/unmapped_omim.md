@@ -6,6 +6,7 @@
 |:--------------|:------------------------------------------------------------------------------------------------------------------------------------|
 | OMIMPS:201180 | Acrofrontofacionasal dysostosis                                                                                                     |
 | OMIMPS:601859 | Autoimmune lymphoproliferative syndrome                                                                                             |
+| OMIMPS:308240 | Lymphoproliferative syndrome                                                                                                        |
 | OMIM:621707   | MAGIS syndrome                                                                                                                      |
 | OMIMPS:620987 | Neurodegeneration, infantile-onset, with optic atrophy and                                                                          |
 | OMIM:621629   | acrofrontofacionasal dysostosis 3                                                                                                   |
@@ -18,6 +19,7 @@
 | OMIM:621666   | congenital fibrosis of extraocular muscles 3a, syndromic 2, with joint contractures, developmental delay, and peripheral neuropathy |
 | OMIM:621570   | cornelia lange lange syndrome 7                                                                                                     |
 | OMIM:621667   | cortical dysplasia, complex, with other brain malformations 17                                                                      |
+| OMIM:621792   | cortical dysplasia, complex, with other brain malformations 18                                                                      |
 | OMIM:621591   | damseh-danson neurodevelopmental disorder                                                                                           |
 | OMIM:621566   | davis-wells syndrome                                                                                                                |
 | OMIM:621728   | deafness, autosomal dominant 55                                                                                                     |
@@ -29,10 +31,13 @@
 | OMIM:621749   | ectodermal dysplasia 19, hypohidrotic/tooth/nail type                                                                               |
 | OMIM:621791   | ectodermal dysplasia 20, hair/nail type                                                                                             |
 | OMIM:621588   | epidermodysplasia verruciformis, susceptibility to, 6                                                                               |
+| OMIM:621811   | episodic kinesigenic dyskinesia 4                                                                                                   |
 | OMIM:621642   | glycolic aciduria, isolated                                                                                                         |
 | OMIM:621720   | hydatidiform mole, recurrent, 5                                                                                                     |
 | OMIM:621721   | hydatidiform mole, recurrent, 6                                                                                                     |
+| OMIM:621760   | hyper-ige syndrome 7, autosomal recessive                                                                                           |
 | OMIM:621654   | hyposulfatemia with skeletal dysplasia                                                                                              |
+| OMIM:621808   | imerslund-grasbeck syndrome 3                                                                                                       |
 | OMIM:621671   | immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency                                                      |
 | OMIM:621699   | immunodeficiency 135                                                                                                                |
 | OMIM:621743   | immunodeficiency, common variable, 16                                                                                               |
@@ -44,7 +49,6 @@
 | OMIM:621644   | kyphomelic dysplasia, itai-ikegawa type                                                                                             |
 | OMIM:621676   | lemire-marshall-drivas-chitayat syndrome                                                                                            |
 | OMIM:621786   | li-hakonarson syndrome                                                                                                              |
-| OMIM:621645   | lung-brain developmental disorder                                                                                                   |
 | OMIM:621585   | mendez-johnson immunoneurologic syndrome                                                                                            |
 | OMIM:621639   | movement disorder, congenital nonprogressive, with ataxia and eye movement abnormalities                                            |
 | OMIM:621678   | multiple endocrine neoplasia, type 5                                                                                                |

@@ -2,9 +2,9 @@
 | Ontology                                        | Tot   |
 |:------------------------------------------------|:------|
 | [ICD10WHO](./migrate_icd10who.md)               | 984   |
-| [OMIM](./migrate_omim.md)                       | 75    |
+| [OMIM](./migrate_omim.md)                       | 79    |
 | [ICD11FOUNDATION](./migrate_icd11foundation.md) | 5,452 |
-| [DOID](./migrate_doid.md)                       | 317   |
+| [DOID](./migrate_doid.md)                       | 367   |
 | [ICD10CM](./migrate_icd10cm.md)                 | 3,904 |
 | [ORDO](./migrate_ordo.md)                       | 268   |
 | [NCIT](./migrate_ncit.md)                       | 2,382 |

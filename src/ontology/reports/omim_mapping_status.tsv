@@ -34,7 +34,6 @@ OMIM:621639	movement disorder, congenital nonprogressive, with ataxia and eye mo
 OMIM:621642	glycolic aciduria, isolated	False	False	False
 OMIM:621643	neurodevelopmental disorder with seizures, spastic tetraparesis, and vision impairment	False	False	False
 OMIM:621644	kyphomelic dysplasia, itai-ikegawa type	False	False	False
-OMIM:621645	lung-brain developmental disorder	False	False	False
 OMIM:621649	intellectual developmental disorder, autosomal recessive 85	False	False	False
 OMIM:621650	spondyloepimetaphyseal dysplasia with tracheal stenosis and ectodermal dysplasia	False	False	False
 OMIM:621654	hyposulfatemia with skeletal dysplasia	False	False	False
@@ -67,6 +66,7 @@ OMIM:621738	intellectual developmental disorder, autosomal recessive 86	False	Fa
 OMIM:621743	immunodeficiency, common variable, 16	False	False	False
 OMIM:621749	ectodermal dysplasia 19, hypohidrotic/tooth/nail type	False	False	False
 OMIM:621758	arthrogryposis multiplex congenita 9, with immunodeficiency	False	False	False
+OMIM:621760	hyper-ige syndrome 7, autosomal recessive	False	False	False
 OMIM:621766	spermatogenic failure 104	False	False	False
 OMIM:621770	oocyte/zygote/embryo maturation arrest 29	False	False	False
 OMIM:621777	developmental and epileptic encephalopathy 123	False	False	False
@@ -74,7 +74,11 @@ OMIM:621783	spermatogenic failure 105	False	False	False
 OMIM:621786	li-hakonarson syndrome	False	False	False
 OMIM:621788	kruer syndrome	False	False	False
 OMIM:621791	ectodermal dysplasia 20, hair/nail type	False	False	False
+OMIM:621792	cortical dysplasia, complex, with other brain malformations 18	False	False	False
+OMIM:621808	imerslund-grasbeck syndrome 3	False	False	False
+OMIM:621811	episodic kinesigenic dyskinesia 4	False	False	False
 OMIMPS:201180	Acrofrontofacionasal dysostosis	False	False	False
+OMIMPS:308240	Lymphoproliferative syndrome	False	False	False
 OMIMPS:601859	Autoimmune lymphoproliferative syndrome	False	False	False
 OMIMPS:620987	Neurodegeneration, infantile-onset, with optic atrophy and	False	False	False
 OMIM:100500		False	False	True
@@ -19729,6 +19733,22 @@ OMIM:621785	MAB21L4	False	True	False
 OMIM:621787	PPDPF	False	True	False
 OMIM:621789	PIH1D2	False	True	False
 OMIM:621790	FAM222A	False	True	False
+OMIM:621793	CCDC191	False	True	False
+OMIM:621794	YJU2B	False	True	False
+OMIM:621795	FAM43B	False	True	False
+OMIM:621796	LRRC71	False	True	False
+OMIM:621797	R3HDML	False	True	False
+OMIM:621798	CCDC70	False	True	False
+OMIM:621799	MSANTD4	False	True	False
+OMIM:621800	CCDC74A	False	True	False
+OMIM:621801	CCDC74B	False	True	False
+OMIM:621802	CALHM4	False	True	False
+OMIM:621803	NKAPD1	False	True	False
+OMIM:621804	TRMT13	False	True	False
+OMIM:621805	CCDC81	False	True	False
+OMIM:621806	CCDC92	False	True	False
+OMIM:621807	YJU2	False	True	False
+OMIM:621810	CCDC77	False	True	False
 OMIMPS:151623	Li-Fraumeni syndrome	False	True	False
 OMIMPS:608902	Drug metabolism, altered (select examples)	False	True	False
 OMIM:173500		False	True	True
@@ -22625,7 +22645,6 @@ OMIM:602501	megalencephaly-capillary malformation-polymicrogyria syndrome	True	F
 OMIM:602522	bartter syndrome, type 4a, neonatal, with sensorineural deafness	True	False	False
 OMIM:602531	grange syndrome	True	False	False
 OMIM:602535	marshall-smith syndrome	True	False	False
-OMIM:602540	ichthyosis, hystrix-like, with deafness	True	False	False
 OMIM:602541	muscular dystrophy, congenital, megaconial type	True	False	False
 OMIM:602557	spondyloepimetaphyseal dysplasia, shohat type	True	False	False
 OMIM:602579	congenital disorder of glycosylation, type ib	True	False	False
@@ -28133,6 +28152,7 @@ OMIM:621539	ebstein-bezieau neurodevelopmental syndrome	True	False	False
 OMIM:621548	retinitis pigmentosa 101	True	False	False
 OMIM:621552	luo-agrawal neurodevelopmental syndrome	True	False	False
 OMIM:621556	deafness, autosomal dominant 91	True	False	False
+OMIM:621645	lung-brain developmental disorder	True	False	False
 OMIMPS:100070	Aortic aneurysm, familial abdominal	True	False	False
 OMIMPS:100300	Adams-Oliver syndrome	True	False	False
 OMIMPS:101800	Acrodysostosis	True	False	False
@@ -28556,7 +28576,6 @@ OMIMPS:306400	Granulomatous disease, chronic	True	False	False
 OMIMPS:306955	Heterotaxy, visceral	True	False	False
 OMIMPS:308205	IFAP syndrome	True	False	False
 OMIMPS:308230	Immunodeficiency with hyper-IgM	True	False	False
-OMIMPS:308240	Lymphoproliferative syndrome	True	False	False
 OMIMPS:308350	Developmental and epileptic encephalopathy	True	False	False
 OMIMPS:309510	Intellectual developmental disorder, X-linked syndromic	True	False	False
 OMIMPS:309530	Intellectual developmental disorder, nonsyndromic, X-linked	True	False	False
@@ -28786,6 +28805,7 @@ OMIM:600146		True	False	True
 OMIM:600309		True	False	True
 OMIM:601251		True	False	True
 OMIM:601563		True	False	True
+OMIM:602540		True	False	True
 OMIM:605365		True	False	True
 OMIM:607683		True	False	True
 OMIM:607801		True	False	True
@@ -30210,7 +30230,7 @@ OMIM:603393	osteosclerotic chondrodysplasia, lethal, with intracellular inclusio
 OMIM:603394	microcephaly, severe, with skeletal anomalies including posterior rib-gap defects	True	True	False
 OMIM:603396	tonoki syndrome	True	True	False
 OMIM:603416	ribosomal protein l21 pseudogene 1	True	True	False
-OMIM:603438	tsukahara syndrome	True	True	False
+OMIM:603438	giuffre-tsukahara syndrome	True	True	False
 OMIM:603439	expansile bone lesions	True	True	False
 OMIM:603446	oroacral syndrome, verloes-koulischer type	True	True	False
 OMIM:603523	chylothorax, congenital	True	True	False

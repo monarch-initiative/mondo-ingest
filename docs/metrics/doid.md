@@ -2,16 +2,16 @@
 
 **IRI:** http://purl.obolibrary.org/obo/mondo/sources/doid.owl
 
-**Version IRI:** http://purl.obolibrary.org/obo/mondo/sources/2026-11-18/doid.owl
+**Version IRI:** http://purl.obolibrary.org/obo/mondo/sources/2026-12-15/doid.owl
 
 ### Entities and axioms
 
 | Metric | Value |
 | ------ | ----- |
 | Annotation properties | 31 |
-| Axioms | 139273 |
-| Logical axioms | 17664 |
-| Classes | 14110 |
+| Axioms | 139857 |
+| Logical axioms | 17757 |
+| Classes | 14159 |
 | Object properties | 2 |
 | Data properties | 0 |
 | Individuals | 0 |
@@ -32,12 +32,12 @@
 
 | Metric | Value |
 | ------ | ----- |
-| AnnotationAssertion | 107464 |
+| AnnotationAssertion | 107906 |
 | EquivalentClasses | 3 |
 | SubAnnotationPropertyOf | 3 |
 | DisjointClasses | 26 |
-| Declaration | 14142 |
-| SubClassOf | 17635 |
+| Declaration | 14191 |
+| SubClassOf | 17728 |
 
 
 #### Entity namespaces: distinct entity count by namespace
@@ -47,8 +47,8 @@
 | DISDRIV | 2 |
 | oboInOwl | 13 |
 | owl | 2 |
-| DOID | 12420 |
-| HP | 132 |
+| DOID | 12469 |
+| HP | 133 |
 | xsd | 1 |
 | CL | 61 |
 | skos | 5 |
@@ -57,7 +57,7 @@
 | FOODON | 24 |
 | NCBITaxon | 339 |
 | TRANS | 13 |
-| SYMP | 306 |
+| SYMP | 305 |
 | OMO | 1 |
 | dc11 | 3 |
 | rdf | 1 |
@@ -74,7 +74,7 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Class | 49602 |
+| Class | 49837 |
 | ObjectIntersectionOf | 3 |
 
 

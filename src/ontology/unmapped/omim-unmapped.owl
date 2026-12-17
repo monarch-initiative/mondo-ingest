@@ -1339,6 +1339,12 @@
     
 
 
+    <!-- http://identifiers.org/hgnc/1096 -->
+
+    <owl:Class rdf:about="http://identifiers.org/hgnc/1096"/>
+    
+
+
     <!-- http://identifiers.org/hgnc/10969 -->
 
     <owl:Class rdf:about="http://identifiers.org/hgnc/10969"/>
@@ -13114,6 +13120,12 @@
     <!-- http://identifiers.org/hgnc/24990 -->
 
     <owl:Class rdf:about="http://identifiers.org/hgnc/24990"/>
+    
+
+
+    <!-- http://identifiers.org/hgnc/24997 -->
+
+    <owl:Class rdf:about="http://identifiers.org/hgnc/24997"/>
     
 
 
@@ -38489,6 +38501,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>ARF1</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>adp-ribosylation factor 1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>arf gtpase 1</oboInOwl:hasExactSynonym>
         <rdfs:label>ARF1</rdfs:label>
         <skos:exactMatch rdf:resource="http://identifiers.org/hgnc/652"/>
     </owl:Class>
@@ -39527,20 +39540,14 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHR_9606chr10q25.2"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <oboInOwl:hasExactSynonym>ADRA2</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>ADRA2A</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>adra2</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>adrar</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>adrenoceptor, alpha-2a</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>alpha-2-adrenergic receptor, platelet type</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>alpha-2a-adrenergic receptor</oboInOwl:hasExactSynonym>
         <rdfs:label>ADRA2A</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://omim.org/entry/104210"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>ADRA2</owl:annotatedTarget>
-        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
-    </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://omim.org/entry/104210"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
@@ -45751,13 +45758,13 @@
         <owl:annotatedSource rdf:resource="https://omim.org/entry/109760"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget>HTR1A</owl:annotatedTarget>
-        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://omim.org/entry/109760"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget>HTR1A</owl:annotatedTarget>
-        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
     </owl:Axiom>
     
 
@@ -57262,12 +57269,6 @@
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
                 <owl:someValuesFrom rdf:resource="https://omim.org/entry/601544"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
-                <owl:someValuesFrom rdf:resource="https://omim.org/entry/602540"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>CX26</oboInOwl:hasExactSynonym>
@@ -81594,6 +81595,18 @@
     <!-- https://omim.org/entry/144150 -->
 
     <owl:Class rdf:about="https://omim.org/entry/144150">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/11277"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/605712"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>HLP</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>flegel disease</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>hyperkeratosis lenticularis perstans</oboInOwl:hasExactSynonym>
@@ -87535,6 +87548,8 @@
             </owl:Restriction>
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>KIDAD</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>hid syndrome</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>ichthyosis, hystrix-like, with deafness</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>keratitis-ichthyosis-deafness syndrome, autosomal dominant</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>kid</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>kid syndrome, autosomal dominant</oboInOwl:hasExactSynonym>
@@ -237801,6 +237816,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>DNAJC3</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>PRKRI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c3</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 3</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>protein kinase inhibitor p58</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>protein kinase, interferon-inducible double-stranded rna-dependent, inhibitor of</oboInOwl:hasExactSynonym>
@@ -248930,6 +248946,12 @@
                 <owl:someValuesFrom rdf:resource="https://omim.org/entry/105250"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/621760"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>OSMR</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>OSMRB</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>oncostatin m receptor</oboInOwl:hasExactSynonym>
@@ -256871,6 +256893,12 @@
                 <owl:someValuesFrom rdf:resource="https://omim.org/entry/612780"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/621811"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>KCNJ10</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>glial inwardly rectifying potassium channel kir4.1</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>potassium channel, inwardly rectifying, subfamily j, member 10</oboInOwl:hasExactSynonym>
@@ -261819,28 +261847,9 @@
     <!-- https://omim.org/entry/602540 -->
 
     <owl:Class rdf:about="https://omim.org/entry/602540">
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
-                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/4284"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
-                <owl:someValuesFrom rdf:resource="https://omim.org/entry/121011"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <oboInOwl:hasExactSynonym>hid syndrome</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>ichthyosis, hystrix-like, with deafness</oboInOwl:hasExactSynonym>
-        <rdfs:label>ichthyosis, hystrix-like, with deafness</rdfs:label>
+        <obo:IAO_0100001 rdf:resource="https://omim.org/entry/148210"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://omim.org/entry/602540"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>ichthyosis, hystrix-like, with deafness</owl:annotatedTarget>
-        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
-    </owl:Axiom>
     
 
 
@@ -275724,12 +275733,12 @@
         <oboInOwl:hasExactSynonym>giuffre-tsukahara syndrome</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>radioulnar synostosis with microcephaly, short stature, scoliosis, and mental retardation</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>tsukahara syndrome</oboInOwl:hasExactSynonym>
-        <rdfs:label>tsukahara syndrome</rdfs:label>
+        <rdfs:label>giuffre-tsukahara syndrome</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://omim.org/entry/603438"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>tsukahara syndrome</owl:annotatedTarget>
+        <owl:annotatedTarget>giuffre-tsukahara syndrome</owl:annotatedTarget>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
     </owl:Axiom>
     
@@ -285347,6 +285356,42 @@
         <owl:annotatedSource rdf:resource="https://omim.org/entry/604043"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget>NEK2</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://omim.org/entry/604053 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/604053">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002525"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHR_9606chr1q41"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/621808"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>3-prime(2-prime),5-prime-bisphosphate nucleotidase 1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>BPNT1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>bisphosphate 3-prime-nucleotidase</oboInOwl:hasExactSynonym>
+        <rdfs:label>BPNT1</rdfs:label>
+        <skos:exactMatch rdf:resource="http://identifiers.org/hgnc/1096"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/604053"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>BPNT1</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/604053"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>BPNT1</owl:annotatedTarget>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
     </owl:Axiom>
     
@@ -299311,6 +299356,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>SIT1</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>shp2-interacting transmembrane adaptor protein 1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>signaling threshold regulating transmembrane adaptor 1</oboInOwl:hasExactSynonym>
         <rdfs:label>SIT1</rdfs:label>
     </owl:Class>
     <owl:Axiom>
@@ -310288,6 +310334,12 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/144150"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
                 <owl:someValuesFrom rdf:resource="https://omim.org/entry/162400"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -315549,8 +315601,8 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>DNAJC12</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>JDP1</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 12</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>j domain-containing protein 1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c12</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 12 j domain-containing protein 1</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC12</rdfs:label>
         <skos:exactMatch rdf:resource="http://identifiers.org/hgnc/28908"/>
     </owl:Class>
@@ -353508,6 +353560,7 @@
         <oboInOwl:hasExactSynonym>DNAJC6</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>auxilin, bovine, homolog of</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>djc6</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c6</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 6</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>kiaa0473</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC6</rdfs:label>
@@ -364344,6 +364397,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>DNAJC19</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>TIM14</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c19</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 19</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>translocase of inner mitochondrial membrane 14, yeast, homolog of</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC19</rdfs:label>
@@ -398395,6 +398449,7 @@
         <oboInOwl:hasExactSynonym>DNAJC5A</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>csp-alpha</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>cysteine string protein</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c5</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 5</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 5, alpha</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC5</rdfs:label>
@@ -497759,6 +497814,49 @@
     
 
 
+    <!-- https://omim.org/entry/616303 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/616303">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002525"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHR_9606chr7q33"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004013"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/621792"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>SORF1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>WDR91</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sorf1, c. elegans, homolog of</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>wd repeat-containing protein 91</oboInOwl:hasExactSynonym>
+        <rdfs:label>WDR91</rdfs:label>
+        <skos:exactMatch rdf:resource="http://identifiers.org/hgnc/24997"/>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/616303"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>SORF1</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/616303"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>WDR91</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/616303"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>WDR91</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://omim.org/entry/616304 -->
 
     <owl:Class rdf:about="https://omim.org/entry/616304">
@@ -511158,6 +511256,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>DNAJA5</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>DNAJC21</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c21</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj homology subfamily a, member 5</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 21</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC21</rdfs:label>
@@ -515762,6 +515861,7 @@
         <oboInOwl:hasExactSynonym>non-smc element 2, s. cerevisiae, homolog of</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>nse2</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>nse2 (mms21) homolog, smc5-smc6 complex sumo ligase</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>nse2 sumo ligase component of smc5/6 complex</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>smc5/smc6 complex sumo ligase NSMCE2</oboInOwl:hasExactSynonym>
         <rdfs:label>NSMCE2</rdfs:label>
         <skos:exactMatch rdf:resource="http://identifiers.org/hgnc/26513"/>
@@ -534235,6 +534335,7 @@
         </rdfs:subClassOf>
         <oboInOwl:hasExactSynonym>DNAJC30</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>WBSCR18</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>dnaj heat-shock protein family (hsp40), member c30</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>dnaj/hsp40 homolog, subfamily c, member 30</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>williams-beuren syndrome chromosome region 18</oboInOwl:hasExactSynonym>
         <rdfs:label>DNAJC30</rdfs:label>
@@ -579755,6 +579856,7 @@
     <!-- https://omim.org/entry/620532 -->
 
     <owl:Class rdf:about="https://omim.org/entry/620532">
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS147060"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
@@ -595155,6 +595257,41 @@
     
 
 
+    <!-- https://omim.org/entry/621760 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/621760">
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS147060"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/8507"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/601743"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>HIES7</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>hyper-ige syndrome 7, autosomal recessive</oboInOwl:hasExactSynonym>
+        <rdfs:label>hyper-ige syndrome 7, autosomal recessive</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621760"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>HIES7</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621760"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>hyper-ige syndrome 7, autosomal recessive</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://omim.org/entry/621766 -->
 
     <owl:Class rdf:about="https://omim.org/entry/621766">
@@ -595402,6 +595539,112 @@
         <owl:annotatedSource rdf:resource="https://omim.org/entry/621791"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget>ectodermal dysplasia 20, hair/nail type</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://omim.org/entry/621792 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/621792">
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS614039"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/24997"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/616303"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>CDCBM18</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>cortical dysplasia, complex, with other brain malformations 18</oboInOwl:hasExactSynonym>
+        <rdfs:label>cortical dysplasia, complex, with other brain malformations 18</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621792"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>CDCBM18</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621792"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>cortical dysplasia, complex, with other brain malformations 18</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://omim.org/entry/621808 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/621808">
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS261100"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/1096"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/604053"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>IGS3</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>imerslund-grasbeck syndrome 3</oboInOwl:hasExactSynonym>
+        <rdfs:label>imerslund-grasbeck syndrome 3</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621808"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>IGS3</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621808"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>imerslund-grasbeck syndrome 3</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://omim.org/entry/621811 -->
+
+    <owl:Class rdf:about="https://omim.org/entry/621811">
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS128100"/>
+        <rdfs:subClassOf rdf:resource="https://omim.org/phenotypicSeries/PS128200"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="http://identifiers.org/hgnc/6256"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0004003"/>
+                <owl:someValuesFrom rdf:resource="https://omim.org/entry/602208"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <oboInOwl:hasExactSynonym>EKD4</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>episodic kinesigenic dyskinesia 4</oboInOwl:hasExactSynonym>
+        <rdfs:label>episodic kinesigenic dyskinesia 4</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621811"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>EKD4</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#ABBREVIATION"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://omim.org/entry/621811"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>episodic kinesigenic dyskinesia 4</owl:annotatedTarget>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/mondo#GENERATED_FROM_LABEL"/>
     </owl:Axiom>
     
@@ -605098,19 +605341,6 @@
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002200"/>
                 <owl:someValuesFrom rdf:resource="https://omim.org/entry/611147"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-    </owl:Class>
-    
-
-
-    <!-- https://www.ncbi.nlm.nih.gov/gene/100188397 -->
-
-    <owl:Class rdf:about="https://www.ncbi.nlm.nih.gov/gene/100188397">
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002200"/>
-                <owl:someValuesFrom rdf:resource="https://omim.org/entry/144150"/>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
